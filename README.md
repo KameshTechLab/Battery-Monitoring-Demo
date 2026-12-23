@@ -35,15 +35,18 @@ The project combines embedded systems, sensor interfacing, LCD display and wirel
 
 ## System Architecture
 
+## System Architecture
+
 ```mermaid
-flowchart TD
+graph TD
     A[Battery] --> B[Voltage Sensor]
     B --> C[Arduino Controller]
     C --> D[LCD Display]
     C --> E[Bluetooth Module]
     C --> F[Buzzer Alert]
-    E --> G[Mobile Serial Terminal]
+    E --> G[Mobile Phone]
 ```
+
 
 ## Applications
 
